@@ -1,0 +1,23 @@
+:root { --ink:#18181b; --muted:#6b6b73; --line:#e4e4e7; --accent:#9f1239; --ok:#166534; --bg:#fafafa; }
+* { box-sizing: border-box; }
+body { margin:0; font:14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+main { max-width:1200px; margin:0 auto; padding:28px 20px 64px; display:grid; grid-template-columns: 420px 1fr; gap:28px; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+h1 { font-size:20px; margin:0 0 4px; } h2 { font-size:15px; margin:20px 0 8px; } .sub { color:var(--muted); margin:0 0 14px; }
+label { display:block; font-weight:600; font-size:12px; margin:10px 0 4px; }
+input, textarea { width:100%; border:1px solid var(--line); border-radius:8px; padding:7px 9px; font:inherit; background:#fff; }
+textarea { min-height:90px; font-family: ui-monospace, Menlo, monospace; font-size:12px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:12px; }
+button { border:1px solid var(--line); background:#fff; border-radius:8px; padding:7px 11px; font:inherit; cursor:pointer; }
+button.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+button.takedown { border-color:var(--accent); color:var(--accent); } button.dismiss { color:var(--muted); }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+.card.approved { border-color:var(--accent); } .card.dismissed { opacity:.55; }
+.top { display:flex; justify-content:space-between; gap:10px; align-items:baseline; }
+.score { font-weight:700; color:var(--accent); white-space:nowrap; }
+.meta { color:var(--muted); font-size:12px; }
+.card ul { margin:6px 0 0; padding-left:18px; }
+.hash { font-family: ui-monospace, Menlo, monospace; font-size:11px; color:var(--muted); margin-top:6px; }
+.status { font-size:12px; font-weight:600; } .status.approved { color:var(--accent); } .status.dismissed { color:var(--muted); }
+.counts { color:var(--muted); margin-bottom:10px; } .err { color:var(--accent); }
+details { margin-top:8px; } summary { cursor:pointer; color:var(--muted); }
